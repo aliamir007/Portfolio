@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --color-tangerine: #ff8a2b;
+  --color-tangerine-dark: #ea6a0a;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-white text-slate-800 font-sans antialiased; }
+section[id] { scroll-margin-top: 4.5rem; }
