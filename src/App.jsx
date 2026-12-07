@@ -77,7 +77,7 @@ function About() {
   return (
     <section id="about" className="bg-white">
       <div className="mx-auto grid max-w-6xl gap-10 px-5 py-20 md:grid-cols-5">
-        <div className="md:col-span-2"><SectionTitle eyebrow="About me">Who I am</SectionTitle></div>
+        <div className="md:col-span-2"><SectionTitle eyebrow="About me">Who am I</SectionTitle></div>
         <div className="space-y-4 md:col-span-3">
           {profile.about.map((p) => <p key={p} className="leading-relaxed text-slate-600">{p}</p>)}
           <ul className="grid gap-3 pt-3 sm:grid-cols-1">
