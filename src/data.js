@@ -66,7 +66,7 @@ export const projects = [
       'Automated fraud alerts and full audit logging for compliance traceability',
     ],
     stack: ['Node.js', 'Express', 'MongoDB', 'Mongoose', 'JWT'],
-    github: '', // TODO: add Banking System repo URL
+    github: 'https://github.com/aliamir007/Banking-System', 
     live: 'https://banking-system-frontend-nine.vercel.app/',
   },
   {
